@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Men's Salon Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header / Navbar -->
+  <header>
+    <div class="container navbar">
+      <h1 class="logo">Men's Salon Hub</h1>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="login.html">Login</a>
+        <a href="register.html">Register</a>
+        <button id="logout-btn" style="display:none;">Logout</button>
+
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Find Your Perfect Grooming Experience Nearby</h1>
+      <p>Book appointments at top men's salons effortlessly</p>
+      <div class="hero-search">
+        <input type="text" id="search-location" placeholder="Enter location">
+        <button onclick="searchSalons()">Search</button>
+        <button onclick="useCurrentLocation()">Near Me</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Nearby Salons Section -->
+  <section class="nearby-salons">
+    <h2>Salons Near You</h2>
+    <div id="salon-list" class="card-grid">
+      <!-- Salon cards will be dynamically injected here -->
+    </div>
+  </section>
+
+  <!-- Featured Services Section -->
+  <section class="featured-services">
+    <h2>Featured Services</h2>
+    <div class="card-grid">
+      <div class="service-card">
+        <h3>Haircut</h3>
+        <p>Classic haircut by top stylists</p>
+      </div>
+      <div class="service-card">
+        <h3>Beard Styling</h3>
+        <p>Professional beard trim & styling</p>
+      </div>
+      <div class="service-card">
+        <h3>Facial</h3>
+        <p>Rejuvenating facial for men</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works Section -->
+  <section class="how-it-works">
+    <h2>How It Works</h2>
+    <div class="steps-grid">
+      <div class="step">
+        <h3>1. Search</h3>
+        <p>Find salons near your location</p>
+      </div>
+      <div class="step">
+        <h3>2. Select Service</h3>
+        <p>Choose from a wide range of grooming services</p>
+      </div>
+      <div class="step">
+        <h3>3. Book</h3>
+        <p>Select date and time for your appointment</p>
+      </div>
+      <div class="step">
+        <h3>4. Enjoy</h3>
+        <p>Get groomed by top professionals</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 Men's Salon Hub. All Rights Reserved.</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
